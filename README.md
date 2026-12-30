@@ -1,28 +1,37 @@
 # Wenlei Zheng
 
-Data and AI developer (École Polytechnique & HEC Paris, MSc Data Science and AI for Business). I build reliable data pipelines and turn business problems into models and agent workflows. Based in Paris, looking for a full-time data role starting January 2027.
+Data and AI developer (MSc Data Science and AI for Business, École Polytechnique & HEC Paris). I build data pipelines and LLM tools whose output can be checked. Based in Paris, looking for a full-time data role starting January 2027.
 
-Website: [wenleizheng.github.io](https://wenleizheng.github.io) · CV text: [data-cv](https://github.com/WenleiZheng/data-cv)
+Website: [wenleizheng.github.io](https://wenleizheng.github.io)
 
-## Selected projects
+## Data engineering
 
-Each project has tests, linting and CI, and a README that states what the results do and do not show.
-
-| Project | What it does | Main finding |
+| Project | What it does | Result |
 |---|---|---|
-| [uplift-email-campaign](https://github.com/WenleiZheng/uplift-email-campaign) | A/B test analysis, CUPED and uplift models (S/T/X/DR learners, Qini) on a randomised e-mail campaign | For the women's e-mail, half the list carries about 86% of the effect, but a one-line rule ranks as well as five models |
-| [industry-factor-backtest](https://github.com/WenleiZheng/industry-factor-backtest) | Industry momentum on 49 US industries, 1927 to 2026: costs, subperiods, Fama-French attribution | Sharpe about 0.5, and the alpha vanishes once the momentum factor is controlled for |
-| [lora-financial-sentiment](https://github.com/WenleiZheng/lora-financial-sentiment) | LoRA fine-tuning of a 0.5B LLM for financial tweet sentiment, against zero-shot, few-shot and TF-IDF | 500 labelled examples are enough to beat TF-IDF trained on 19 times more data |
 | [subscription-status-history](https://github.com/WenleiZheng/subscription-status-history) | dbt: status history from duplicated and corrected events, every customer reported once | On synthetic data, the obvious inner-join query misses 119 of 784 organisations |
-| [complete-extract](https://github.com/WenleiZheng/complete-extract) | Extraction from an awkward paginated API, plus an API version migration dry run in Dagster | Across 7 simulated scenarios, a usual paging loop silently loses data in 6, the extractor in none |
-| [databricks-lakehouse-ecommerce-analytics](https://github.com/WenleiZheng/databricks-lakehouse-ecommerce-analytics) | Bronze-Silver-Gold lakehouse on real UK retail transactions with data quality checks and KPI marts | |
-| [sme-banking-risk-compliance-analytics](https://github.com/WenleiZheng/sme-banking-risk-compliance-analytics) | Synthetic alert pipeline, reusable SQL risk views and a dashboard for investigation queues | |
+| [complete-extract](https://github.com/WenleiZheng/complete-extract) | Extraction from an awkward paginated API, plus an API version migration dry run in Dagster | In 7 simulated scenarios, a usual paging loop silently loses data in 6, a sturdier one in 1, the extractor in none |
+| [multi-country-dbt](https://github.com/WenleiZheng/multi-country-dbt) | Compliance rules for several countries with one dbt model set and a row of configuration per country | Boundary days unit-tested; a country without a rule fails the build |
+| [lgd-backtest](https://github.com/WenleiZheng/lgd-backtest) | Out-of-time loss severity backtest on 1.57M public SBA loans | Found that the loan term appears to leak the outcome |
 
-## Other work
+## LLM systems and evaluation
 
-- [climate-yield-model](https://github.com/WenleiZheng/climate-yield-model): random forest for French wheat yield from climate features
-- [solvency2-ai-agent](https://github.com/WenleiZheng/solvency2-ai-agent): Streamlit app for volatility and VaR with LLM-written risk notes
+| Project | What it does | Result |
+|---|---|---|
+| [scoped-analyst](https://github.com/WenleiZheng/scoped-analyst) | Text-to-SQL agent where PostgreSQL row-level security, not the prompt, decides who sees what | Attack tests send SQL straight to the database, bypassing the application's checks |
+| [verified-sql-agent](https://github.com/WenleiZheng/verified-sql-agent) | A model's query must pass deterministic checks before a human approves it | 22 planted bugs: execution alone catches 0, the checks catch 20 (no live model run yet) |
+| [judge-audit](https://github.com/WenleiZheng/judge-audit) | Audit of LLM hallucination judges against human annotations | A baseline that never reads the answer matches the best judge's pooled AUROC |
+| [lora-financial-sentiment](https://github.com/WenleiZheng/lora-financial-sentiment) | LoRA fine-tuning of a 0.5B model against prompting and TF-IDF | With 500 examples, macro-F1 0.815 against 0.758 for TF-IDF trained on 9,543 |
+| [solar-ops-mcp](https://github.com/WenleiZheng/solar-ops-mcp) | MCP server giving agents tested analytics tools for a simulated solar fleet | Finds both injected faults and nothing on the healthy site |
+
+## Statistics and modelling
+
+| Project | What it does | Result |
+|---|---|---|
+| [uplift-email-campaign](https://github.com/WenleiZheng/uplift-email-campaign) | A/B test analysis, CUPED and uplift models on a randomised e-mail experiment | A one-line rule is as good as the best of five uplift models |
+| [industry-factor-backtest](https://github.com/WenleiZheng/industry-factor-backtest) | Industry momentum on 49 US industries, 1927 to 2026 | Sharpe 0.47 before costs, 0.22 since 2000; alpha not significant once momentum is controlled for |
+| [rough-vol-lab](https://github.com/WenleiZheng/rough-vol-lab) | Rough Bergomi pricing, Hurst estimation and volatility forecasting on simulated data | Shows how measurement noise distorts Hurst estimates and forecast comparisons |
+| [climate-yield-model](https://github.com/WenleiZheng/climate-yield-model) | Walk-forward test of weather features for French wheat yields | A random forest does not clearly beat the department's historical mean |
 
 ## Tools
 
-SQL, Python, dbt, Snowflake, Airflow, Databricks and PySpark, scikit-learn, PyTorch, Docker, Git.
+SQL, Python, dbt, Snowflake, Airflow, Databricks and PySpark, PostgreSQL, scikit-learn, PyTorch, Docker, Git.
