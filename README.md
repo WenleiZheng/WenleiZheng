@@ -13,7 +13,7 @@ Website: [wenleizheng.github.io](https://wenleizheng.github.io)
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/WenleiZheng/payment-event-pipeline"><img src="https://raw.githubusercontent.com/WenleiZheng/payment-event-pipeline/main/docs/reconciliation.png" alt="Streaming payments: Totals stay exact after a crash and a full replay."></a><br><b><a href="https://github.com/WenleiZheng/payment-event-pipeline">Streaming payments</a></b><br>Totals stay exact after a crash and a full replay.</td>
-<td width="50%" valign="top"><a href="https://github.com/WenleiZheng/lgd-backtest"><img src="https://raw.githubusercontent.com/WenleiZheng/lgd-backtest/main/reports/figures/term_leak.png" alt="Loss given default: The published loan term leaks the outcome."></a><br><b><a href="https://github.com/WenleiZheng/lgd-backtest">Loss given default</a></b><br>The published loan term leaks the outcome.</td>
+<td width="50%" valign="top"><a href="https://github.com/WenleiZheng/lgd-backtest"><img src="https://raw.githubusercontent.com/WenleiZheng/lgd-backtest/main/reports/figures/term_leak.png" alt="Loss given default: Three published loan fields appear to leak the outcome."></a><br><b><a href="https://github.com/WenleiZheng/lgd-backtest">Loss given default</a></b><br>Three published loan fields appear to leak the outcome.</td>
 </tr>
 </table>
 
@@ -25,7 +25,7 @@ Website: [wenleizheng.github.io](https://wenleizheng.github.io)
 | [payment-event-pipeline](https://github.com/WenleiZheng/payment-event-pipeline) | Kafka, PySpark and Airflow pipeline, checked against a known answer | Ingest killed half-way and resumed: 0 differences on 206,000 synthetic messages |
 | [complete-extract](https://github.com/WenleiZheng/complete-extract) | Extraction from an awkward paginated API, plus an API version migration dry run in Dagster | In 7 simulated scenarios, a usual paging loop silently loses data in 6, a sturdier one in 1, the extractor in none |
 | [multi-country-dbt](https://github.com/WenleiZheng/multi-country-dbt) | Compliance rules for several countries with one dbt model set and a row of configuration per country | Boundary days unit-tested; a country without a rule fails the build |
-| [lgd-backtest](https://github.com/WenleiZheng/lgd-backtest) | Out-of-time loss severity backtest on 1.57M public SBA loans | Found that the loan term appears to leak the outcome |
+| [lgd-backtest](https://github.com/WenleiZheng/lgd-backtest) | Out-of-time loss severity backtest on 1.38M public SBA loans | Found that three published fields appear to leak the outcome |
 
 ## LLM systems and evaluation
 
@@ -43,7 +43,7 @@ Website: [wenleizheng.github.io](https://wenleizheng.github.io)
 | Project | What it does | Result |
 |---|---|---|
 | [uplift-email-campaign](https://github.com/WenleiZheng/uplift-email-campaign) | A/B test analysis, CUPED and uplift models on a randomised e-mail experiment | A one-line rule is as good as the best of five uplift models |
-| [industry-factor-backtest](https://github.com/WenleiZheng/industry-factor-backtest) | Industry momentum on 49 US industries, 1927 to 2026 | Sharpe 0.47 before costs, 0.22 since 2000; alpha not significant once momentum is controlled for |
+| [industry-factor-backtest](https://github.com/WenleiZheng/industry-factor-backtest) | Industry momentum on 49 US industries, 1927 to 2026 | 12-1 momentum: Sharpe 0.47 before costs, 0.22 since 2000; its alpha is not significant once momentum is controlled for |
 | [rough-vol-lab](https://github.com/WenleiZheng/rough-vol-lab) | Rough Bergomi pricing, Hurst estimation and volatility forecasting on simulated data | Shows how measurement noise distorts Hurst estimates and forecast comparisons |
 | [climate-yield-model](https://github.com/WenleiZheng/climate-yield-model) | Walk-forward test of weather features for French wheat yields | A random forest does not clearly beat the department's historical mean |
 
