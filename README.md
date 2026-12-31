@@ -17,6 +17,7 @@ Website: [wenleizheng.github.io](https://wenleizheng.github.io)
 
 | Project | What it does | Result |
 |---|---|---|
+| [filing-rag](https://github.com/WenleiZheng/filing-rag) | RAG over SEC filings with page citations, each stage measured on FinanceBench | Narrowing to the right filing raises recall@5 from 0.40 to 0.56; 17 of 35 numeric test questions answered correctly |
 | [scoped-analyst](https://github.com/WenleiZheng/scoped-analyst) | Text-to-SQL agent where PostgreSQL row-level security, not the prompt, decides who sees what | Attack tests send SQL straight to the database, bypassing the application's checks |
 | [verified-sql-agent](https://github.com/WenleiZheng/verified-sql-agent) | A model's query must pass deterministic checks before a human approves it | 22 planted bugs: execution alone catches 0, the checks catch 20 (no live model run yet) |
 | [judge-audit](https://github.com/WenleiZheng/judge-audit) | Audit of LLM hallucination judges against human annotations | A baseline that never reads the answer matches the best judge's pooled AUROC |
