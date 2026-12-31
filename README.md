@@ -9,6 +9,7 @@ Website: [wenleizheng.github.io](https://wenleizheng.github.io)
 | Project | What it does | Result |
 |---|---|---|
 | [subscription-status-history](https://github.com/WenleiZheng/subscription-status-history) | dbt: status history from duplicated and corrected events, every customer reported once | On synthetic data, the obvious inner-join query misses 119 of 784 organisations |
+| [payment-event-pipeline](https://github.com/WenleiZheng/payment-event-pipeline) | Kafka, PySpark and Airflow pipeline, checked against a known answer | Ingest killed half-way and resumed: 0 differences on 206,000 synthetic messages |
 | [complete-extract](https://github.com/WenleiZheng/complete-extract) | Extraction from an awkward paginated API, plus an API version migration dry run in Dagster | In 7 simulated scenarios, a usual paging loop silently loses data in 6, a sturdier one in 1, the extractor in none |
 | [multi-country-dbt](https://github.com/WenleiZheng/multi-country-dbt) | Compliance rules for several countries with one dbt model set and a row of configuration per country | Boundary days unit-tested; a country without a rule fails the build |
 | [lgd-backtest](https://github.com/WenleiZheng/lgd-backtest) | Out-of-time loss severity backtest on 1.57M public SBA loans | Found that the loan term appears to leak the outcome |
