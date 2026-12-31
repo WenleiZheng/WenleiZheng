@@ -4,6 +4,19 @@ Data and AI developer (MSc Data Science and AI for Business, École Polytechniqu
 
 Website: [wenleizheng.github.io](https://wenleizheng.github.io)
 
+## Start here
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/WenleiZheng/filing-rag"><img src="https://raw.githubusercontent.com/WenleiZheng/filing-rag/main/docs/results.png" alt="RAG over SEC filings: Is a wrong answer the fault of the search or the model?"></a><br><b><a href="https://github.com/WenleiZheng/filing-rag">RAG over SEC filings</a></b><br>Is a wrong answer the fault of the search or the model?</td>
+<td width="50%" valign="top"><a href="https://github.com/WenleiZheng/judge-audit"><img src="https://raw.githubusercontent.com/WenleiZheng/judge-audit/main/reports/figures/pooled_vs_within.png" alt="Auditing LLM judges: A judge that never reads the answer can score as well as the best one."></a><br><b><a href="https://github.com/WenleiZheng/judge-audit">Auditing LLM judges</a></b><br>A judge that never reads the answer can score as well as the best one.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/WenleiZheng/payment-event-pipeline"><img src="https://raw.githubusercontent.com/WenleiZheng/payment-event-pipeline/main/docs/reconciliation.png" alt="Streaming payments: Totals stay exact after a crash and a full replay."></a><br><b><a href="https://github.com/WenleiZheng/payment-event-pipeline">Streaming payments</a></b><br>Totals stay exact after a crash and a full replay.</td>
+<td width="50%" valign="top"><a href="https://github.com/WenleiZheng/lgd-backtest"><img src="https://raw.githubusercontent.com/WenleiZheng/lgd-backtest/main/reports/figures/term_leak.png" alt="Loss given default: The published loan term leaks the outcome."></a><br><b><a href="https://github.com/WenleiZheng/lgd-backtest">Loss given default</a></b><br>The published loan term leaks the outcome.</td>
+</tr>
+</table>
+
 ## Data engineering
 
 | Project | What it does | Result |
